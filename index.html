@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport"
+      content="width=device-width, initial-scale=1.0" />
+    <title>Payal Meena | Lead Mobile Engineer</title>
+    <meta name="description"
+      content="Portfolio of Payal Meena, Lead Mobile Engineer
+      specializing in React Native, TypeScript, iOS, and Android." />
+    <meta property="og:title"
+      content="Payal Meena | Portfolio" />
+    <meta property="og:description"
+      content="Cross-platform mobile apps in React Native,
+      TypeScript, Flutter, and Node.js." />
+    <meta property="og:image" content="/og-image.png" />
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" />
+    <script>
+      (function () {
+        var t = localStorage.getItem("theme");
+        var d = window.matchMedia(
+          "(prefers-color-scheme: dark)").matches;
+        if (t === "dark" || (!t && d)) {
+          document.documentElement.classList.add("dark");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
